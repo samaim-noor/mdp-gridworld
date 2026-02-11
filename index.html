@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Markov Decision Process Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Markov Decision Process Visualizer</h1>
+
+    <div class="controls">
+        <select id="algorithm">
+            <option value="value">Value Iteration</option>
+            <option value="policy">Policy Iteration</option>
+        </select>
+
+        <label class="gamma-control">
+            γ: <span id="gammaValue">0.90</span>
+            <input type="range" id="gamma" min="0" max="1" step="0.01" value="0.9">
+        </label>
+
+        <button id="stepBtn">Step</button>
+        <button id="resetBtn">Reset</button>
+
+        <div class="info">
+            Iteration: <span id="iteration">0</span> |
+            Δ: <span id="delta">0.00000</span> |
+            Status: <span id="status">Running</span>
+        </div>
+    </div>
+
+    <div id="grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
